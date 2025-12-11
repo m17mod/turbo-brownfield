@@ -1,0 +1,17 @@
+{
+  "Welcome back": "أهلا بعودتك",
+  "Login": "دخول",
+  "Sign in": "تسجيل الدخول",
+  "Sign out": "تسجيل الخروج",
+  "Sign up": "تسجيل حساب",
+  "Register": "تسجيل حساب",
+  "Create account": "إنشاء حساب",
+  "Already have an account?": "هل لديك حساب؟",
+  "Email": "البريد الالكتروني",
+  "Password": "كلمة المرور",
+  "Full name": "الأسم كامل",
+  "Create your account": "أنشئ حسابك",
+  "Dont have an account?": "ليس لديك حساب؟",
+
+  "checkout_{count}_item": "{count, plural, =1 {شراء سلعة} =2 {شراء سلعتين} other {شراء # سلع}}"
+}

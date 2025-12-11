@@ -1,0 +1,27 @@
+{
+  "name": "@repo/hooks",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "build:components": "tsc",
+    "check-types": "tsc --noEmit",
+    "dev:components": "tsc --watch",
+    "lint": "eslint src --max-warnings 0"
+  },
+  "dependencies": {
+    "node-jose": "^2.2.0",
+    "react-intl": "^7.1.14"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "*",
+    "@repo/typescript-config": "*",
+    "@types/react": "*",
+    "eslint": "*",
+    "typescript": "*",
+
+    "@types/node-jose": "^1.1.13"
+  }
+}

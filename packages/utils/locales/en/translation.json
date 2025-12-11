@@ -1,0 +1,17 @@
+{
+  "Welcome back": "Welcome back",
+  "Login": "Login",
+  "Register": "Register",
+  "Sign in": "Sign in",
+  "Sign out": "Sign out",
+  "Sign up": "Sign up",
+  "Create account": "Create account",
+  "Already have an account?": "Already have an account?",
+  "Email": "Email",
+  "Password": "Password",
+  "Full name": "Full name",
+  "Create your account": "Create your account",
+  "Dont have an account?": "Don't have an account?",
+
+  "checkout_{count}_item": "Checkout {count, plural, =1 {# item} other {# items}}"
+}
